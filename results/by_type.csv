@@ -1,0 +1,5 @@
+office,polls,mean_error,mean_abs_error,pct_outside_moe
+Governor,3513,0.739,5.592,31.483
+House,2923,0.519,6.824,31.303
+President,5867,0.845,4.555,24.305
+Senate,4923,0.132,5.478,31.586
